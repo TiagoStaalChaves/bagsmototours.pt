@@ -27,8 +27,6 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .brand span{display:flex;flex-direction:column;line-height:1;font-family:'Barlow Condensed',sans-serif}
 .brand b{font-weight:700;font-size:24px;letter-spacing:.06em}
 .brand i{font-style:normal;font-weight:500;font-size:14px;letter-spacing:.18em;color:#8cc152}
-header nav a{color:#e9e7e1;text-decoration:none;font-weight:500}
-header nav a:hover{color:#8cc152}
 .hero{position:relative;flex:1;display:flex;overflow:hidden}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,20,19,.9) 0%,rgba(20,20,19,.62) 48%,rgba(20,20,19,.12) 100%)}
@@ -41,19 +39,18 @@ h1{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-trans
 .en{margin:0;font-size:16px;color:#c9c6bd;max-width:36em}
 footer{background:#1b1b1a;border-top:1px solid #2e2d2a}
 footer .wrap{display:flex;flex-wrap:wrap;gap:14px 36px;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:22px;font-size:16px}
-.contacts{display:flex;flex-wrap:wrap;gap:12px 28px}
-.contacts a{color:#e9e7e1;text-decoration:none}
-.contacts a:hover{color:#8cc152}
-.contacts strong{color:#8cc152;font-weight:600;margin-right:6px}
+.contacts{display:flex;flex-wrap:wrap;gap:10px}
+.contacts a{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;border:1px solid #3a3936;border-radius:999px;padding:9px 16px;min-height:44px;transition:border-color .2s,background .2s}
+.contacts a:hover,.contacts a:focus-visible{border-color:#8cc152;background:#262523;outline:none}
+.contacts strong{color:#8cc152;font-weight:600}
 .copy{color:#8c8a83;font-size:14px}
-@media (max-width:600px){.lead{font-size:18px}header nav{display:none}}
+@media (max-width:600px){.lead{font-size:18px}}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
     <a class="brand" href="./"><img src="logo.png" alt="BAGS"><span><b>BAGS</b><i>ADVENTURE TOURS</i></span></a>
-    <nav><a href="#contactos">Contacto</a></nav>
   </div>
 </header>
 
@@ -71,9 +68,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px 36px;align-items:center;justif
 <footer id="contactos">
   <div class="wrap">
     <div class="contacts">
-      <span><strong>Email</strong><a href="mailto:bags.motorcycle.riding.group@gmail.com">bags.motorcycle.riding.group@gmail.com</a></span>
-      <span><strong>Instagram</strong><a href="https://www.instagram.com/bags333.pt/" target="_blank" rel="noopener">@bags333.pt</a></span>
-      <span><strong>YouTube</strong><a href="https://www.youtube.com/@BAGS-333" target="_blank" rel="noopener">@BAGS-333</a></span>
+      <a href="mailto:bags.motorcycle.riding.group@gmail.com"><strong>Email</strong>bags.motorcycle.riding.group@gmail.com</a>
+      <a href="https://www.instagram.com/bags333.pt/" target="_blank" rel="noopener"><strong>Instagram</strong>@bags333.pt</a>
+      <a href="https://www.youtube.com/@BAGS-333" target="_blank" rel="noopener"><strong>YouTube</strong>@BAGS-333</a>
     </div>
     <span class="copy">© 2026 BAGS Adventure Tours · Almancil, Algarve</span>
   </div>
