@@ -35,7 +35,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,20,19,.7) 0%,rgba(20,20,19,.45) 42%,rgba(20,20,19,0) 72%),linear-gradient(0deg,rgba(20,20,19,.7) 0%,rgba(20,20,19,0) 30%)}
 h1,.kicker,.en{text-shadow:0 2px 14px rgba(0,0,0,.35)}
 .lead{font-weight:500;color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.75),0 2px 16px rgba(0,0,0,.55)}
-.hero .wrap{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;gap:20px;padding-top:120px;padding-bottom:150px;width:100%}
+.hero .wrap{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center;gap:20px;padding-top:120px;padding-bottom:110px;width:100%}
 .kicker{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:18px;letter-spacing:.14em;color:#8cc152}
 h1{margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(64px,12vw,140px);line-height:.88;max-width:11em}
 h1 span{display:block;color:#8cc152}
@@ -46,19 +46,37 @@ h1 span{display:block;color:#8cc152}
 footer{position:absolute;left:0;right:0;bottom:0;z-index:2;background:transparent}
 body{position:relative}
 footer .wrap{display:flex;flex-wrap:wrap;gap:14px 36px;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:22px;font-size:16px}
-.contacts{display:flex;flex-wrap:wrap;gap:10px}
-.contacts a{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.35);background:rgba(20,20,19,.35);backdrop-filter:blur(6px);border-radius:999px;padding:9px 16px;min-height:44px;transition:border-color .2s,background .2s}
-.contacts a:hover,.contacts a:focus-visible{border-color:#8cc152;background:#262523;outline:none}
-.contacts strong{color:#8cc152;font-weight:600}
+.menu{position:relative}
+.burger{width:48px;height:48px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;background:rgba(20,20,19,.35);border:1px solid rgba(255,255,255,.35);border-radius:8px;cursor:pointer;backdrop-filter:blur(6px);padding:0}
+.burger span{display:block;width:22px;height:2px;background:#fff;border-radius:2px;transition:transform .2s,opacity .2s}
+.burger:hover,.burger:focus-visible{border-color:#8cc152;outline:none}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+.panel{position:absolute;right:0;top:calc(100% + 10px);min-width:280px;background:rgba(27,27,26,.96);border:1px solid rgba(255,255,255,.15);border-radius:10px;padding:8px;box-shadow:0 12px 32px rgba(0,0,0,.4)}
+.panel[hidden]{display:none}
+.panel p{margin:6px 12px 8px;font-family:'Barlow Condensed',sans-serif;font-weight:600;font-size:14px;letter-spacing:.14em;color:#8cc152;text-transform:uppercase}
+.panel a{display:flex;flex-direction:column;gap:2px;padding:10px 12px;border-radius:6px;text-decoration:none;color:#fff;font-size:16px}
+.panel a small{font-size:13px;color:#b9b6ad;letter-spacing:.04em;text-transform:uppercase;font-weight:600}
+.panel a:hover,.panel a:focus-visible{background:#2b2a27;outline:none}
 .copy{color:#d7d4cc;font-size:14px}
 .hero{flex:1 0 auto;min-height:100vh}.soon{white-space:nowrap;flex-wrap:wrap}
-@media (max-width:600px){.hero::after{background:linear-gradient(180deg,rgba(20,20,19,.35) 0%,rgba(20,20,19,.55) 45%,rgba(20,20,19,.75) 100%)}.lead{font-size:18px}.hero .wrap{padding-top:100px;padding-bottom:250px}.soon{font-size:22px}}
+@media (max-width:600px){.hero::after{background:linear-gradient(180deg,rgba(20,20,19,.35) 0%,rgba(20,20,19,.55) 45%,rgba(20,20,19,.75) 100%)}.lead{font-size:18px}.hero .wrap{padding-top:100px;padding-bottom:110px}.soon{font-size:22px}}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
     <a class="brand" href="./"><img src="logo.png" alt="BAGS"><span><b>BAGS</b><i>ADVENTURE TOURS</i></span></a>
+    <nav class="menu">
+      <button class="burger" type="button" aria-label="Contactos" aria-expanded="false" aria-controls="menu-panel"><span></span><span></span><span></span></button>
+      <div class="panel" id="menu-panel" hidden>
+        <p>Contactos</p>
+        <a href="mailto:bagsadventuretours@gmail.com"><small>Email</small>bagsadventuretours@gmail.com</a>
+        <a href="https://www.instagram.com/bags333.pt/" target="_blank" rel="noopener"><small>Instagram</small>@bags333.pt</a>
+        <a href="https://www.youtube.com/@BAGS-333" target="_blank" rel="noopener"><small>YouTube</small>@BAGS-333</a>
+      </div>
+    </nav>
   </div>
 </header>
 
@@ -75,13 +93,15 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px 36px;align-items:center;justif
 
 <footer id="contactos">
   <div class="wrap">
-    <div class="contacts">
-      <a href="mailto:bagsadventuretours@gmail.com"><strong>Email</strong>bagsadventuretours@gmail.com</a>
-      <a href="https://www.instagram.com/bags333.pt/" target="_blank" rel="noopener"><strong>Instagram</strong>@bags333.pt</a>
-      <a href="https://www.youtube.com/@BAGS-333" target="_blank" rel="noopener"><strong>YouTube</strong>@BAGS-333</a>
-    </div>
     <span class="copy">© 2026 BAGS Adventure Tours · Almancil, Algarve</span>
   </div>
 </footer>
+<script>
+(function(){var b=document.querySelector('.burger'),p=document.getElementById('menu-panel');
+function set(o){b.setAttribute('aria-expanded',o);p.hidden=!o}
+b.addEventListener('click',function(e){e.stopPropagation();set(p.hidden)});
+document.addEventListener('click',function(e){if(!p.hidden&&!p.contains(e.target))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden){set(false);b.focus()}});})();
+</script>
 </body>
 </html>
