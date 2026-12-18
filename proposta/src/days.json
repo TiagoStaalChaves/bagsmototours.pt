@@ -1,0 +1,307 @@
+{
+ "grand": [
+  {
+   "n": 1,
+   "t": "Lisboa → Tomar",
+   "km": "238",
+   "txt": "Saída de Lisboa de manhã cedo, antes do trânsito. Sintra de manhã, Óbidos de passagem e o castelo de Almourol no meio do Tejo. Tarde em Tomar, a cidade dos Templários, com visita ao Convento de Cristo.",
+   "par": "Sintra, Óbidos, Castelo de Almourol",
+   "alt": "Tomar ao anoitecer, com o rio Nabão e o castelo iluminado",
+   "dor": "Tomar"
+  },
+  {
+   "n": 2,
+   "t": "Tomar → Serra da Estrela",
+   "km": "269",
+   "txt": "A N2 de Tomar até às aldeias do xisto de Fajão e do Piódão, depois Seia, Gouveia e a subida pelo Vale Glaciar do Zêzere até à Torre. Chegada ao fim da tarde, com tempo para descansar e jantar calmo na pousada.",
+   "par": "Vila de Rei, Sertã, Pampilhosa da Serra, Fajão, Piódão, Seia, Gouveia, Manteigas",
+   "alt": "",
+   "dor": "Pousada da Serra da Estrela, Torre"
+  },
+  {
+   "n": 3,
+   "t": "Torre → Porto",
+   "km": "≈ 250",
+   "txt": "Descida da Serra da Estrela por Seia e Oliveira do Hospital até Santa Comba Dão, a mata do Buçaco, leitão na Mealhada ao almoço e Aveiro, com os canais e os moliceiros. Chegada ao fim da tarde ao hotel em Vila Nova de Gaia, junto ao rio.",
+   "par": "Seia, Oliveira do Hospital, Santa Comba Dão, Buçaco, Mealhada, Aveiro",
+   "alt": "Torre → Gouveia → Viseu → Castro Daire → Arouca, com a Serra da Freita e a ponte 516, até ao Porto. Cerca de 215 km, sem Aveiro.",
+   "dor": "Vila Nova de Gaia"
+  },
+  {
+   "n": 4,
+   "t": "Dia livre no Porto",
+   "km": null,
+   "txt": "Dia de descanso, sem mota. O hotel fica em Vila Nova de Gaia, junto às caves de Vinho do Porto, e o centro do Porto fica a pé pela ponte D. Luís: a Ribeira, a Sé, a Livraria Lello ou um passeio de barco pelas seis pontes.",
+   "par": "Ribeira, caves de Vila Nova de Gaia, cruzeiro das seis pontes",
+   "alt": "",
+   "dor": "Vila Nova de Gaia"
+  },
+  {
+   "n": 5,
+   "t": "Gaia → Pinhão pela N222",
+   "km": "≈ 170",
+   "txt": "Saída cedo de Gaia pela N222, sempre junto ao Douro pela margem sul: Castelo de Paiva, Cinfães e Resende, com as cerejeiras e o rio lá em baixo. Almoço em Lamego e depois o troço mais famoso da N222, da Régua ao Pinhão, entre socalcos de vinha. Fim de tarde no miradouro de Casal de Loivos e numa quinta, com prova de vinhos.",
+   "par": "Castelo de Paiva, Cinfães, Resende, Lamego, Peso da Régua, Miradouro de Casal de Loivos",
+   "alt": "Vale do Douro com os socalcos de vinha e o rio",
+   "dor": "Pinhão"
+  },
+  {
+   "n": 6,
+   "t": "Pinhão → Belmonte",
+   "km": "234",
+   "txt": "Dia das aldeias históricas: Marialva, Castelo Rodrigo, a fortaleza de Almeida e Castelo Mendo, até Belmonte.",
+   "par": "Marialva, Castelo Rodrigo, Almeida, Castelo Mendo",
+   "alt": "",
+   "dor": "Belmonte"
+  },
+  {
+   "n": 7,
+   "t": "Belmonte → Marvão",
+   "km": "256",
+   "txt": "Castelo Novo, Monsanto entre penedos, as ruínas romanas de Idanha-a-Velha e Castelo de Vide. Subida a Marvão, vila amuralhada no alto da Serra de São Mamede.",
+   "par": "Castelo Novo, Monsanto, Idanha-a-Velha, Castelo de Vide",
+   "alt": "",
+   "dor": "Marvão"
+  },
+  {
+   "n": 8,
+   "t": "Marvão → Serpa",
+   "km": "230",
+   "txt": "Descida pela raia: as fortificações de Elvas, Monsaraz sobre o Alqueva e Moura. Fim do dia em Serpa.",
+   "par": "Elvas, Monsaraz, Moura",
+   "alt": "",
+   "dor": "Serpa"
+  },
+  {
+   "n": 9,
+   "t": "Serpa → Faro",
+   "km": "248",
+   "txt": "Mértola sobre o Guadiana, as minas do Pomarão e Alcoutim, e travessia da Serra do Caldeirão pelo Malhão até Faro.",
+   "par": "Mértola, Pomarão, Alcoutim, Malhão",
+   "alt": "",
+   "dor": "Faro"
+  },
+  {
+   "n": 10,
+   "t": "Faro → Sagres",
+   "km": "131",
+   "txt": "Dia curto pela costa: Lagos e o Cabo de São Vicente, com o pôr do sol em Sagres.",
+   "par": "Lagos, Cabo de São Vicente",
+   "alt": "Motas num miradouro da costa do Algarve ao fim da tarde",
+   "dor": "Sagres"
+  },
+  {
+   "n": 11,
+   "t": "Sagres → Évora",
+   "km": "268",
+   "txt": "Subida à Fóia, o ponto mais alto da Serra de Monchique, e travessia do Alentejo até Évora.",
+   "par": "Fóia (Monchique), Alentejo interior",
+   "alt": "Três motas no alto da serra, com a planície e o mar ao fundo",
+   "dor": "Évora"
+  },
+  {
+   "n": 12,
+   "t": "Évora → Lisboa",
+   "km": "175",
+   "txt": "Alcácer do Sal, a estrada da Arrábida e Setúbal, e chegada a Lisboa ao fim da tarde.",
+   "par": "Alcácer do Sal, Arrábida, Setúbal",
+   "alt": "",
+   "dor": "Lisboa (fim do tour)"
+  }
+ ],
+ "essencial": [
+  {
+   "n": 1,
+   "t": "Lisboa → Tomar",
+   "km": "238",
+   "txt": "Saída de Lisboa de manhã cedo, antes do trânsito. Sintra de manhã, Óbidos de passagem e o castelo de Almourol no meio do Tejo. Tarde em Tomar, a cidade dos Templários, com visita ao Convento de Cristo.",
+   "par": "Sintra, Óbidos, Castelo de Almourol",
+   "alt": "Tomar ao anoitecer, com o rio Nabão e o castelo iluminado",
+   "dor": "Tomar"
+  },
+  {
+   "n": 2,
+   "t": "Tomar → Serra da Estrela",
+   "km": "269",
+   "txt": "A N2 de Tomar até às aldeias do xisto de Fajão e do Piódão, depois Seia, Gouveia e a subida pelo Vale Glaciar do Zêzere até à Torre. Chegada ao fim da tarde, com tempo para descansar e jantar calmo na pousada.",
+   "par": "Vila de Rei, Sertã, Pampilhosa da Serra, Fajão, Piódão, Seia, Gouveia, Manteigas",
+   "alt": "",
+   "dor": "Pousada da Serra da Estrela, Torre"
+  },
+  {
+   "n": 3,
+   "t": "Torre → Porto",
+   "km": "≈ 250",
+   "txt": "Descida da Serra da Estrela por Seia e Oliveira do Hospital até Santa Comba Dão, a mata do Buçaco, leitão na Mealhada ao almoço e Aveiro, com os canais e os moliceiros. Chegada ao fim da tarde ao hotel em Vila Nova de Gaia, junto ao rio.",
+   "par": "Seia, Oliveira do Hospital, Santa Comba Dão, Buçaco, Mealhada, Aveiro",
+   "alt": "Torre → Gouveia → Viseu → Castro Daire → Arouca, com a Serra da Freita e a ponte 516, até ao Porto. Cerca de 215 km, sem Aveiro.",
+   "dor": "Vila Nova de Gaia"
+  },
+  {
+   "n": 4,
+   "t": "Dia livre no Porto",
+   "km": null,
+   "txt": "Dia de descanso, sem mota. O hotel fica em Vila Nova de Gaia, junto às caves de Vinho do Porto, e o centro do Porto fica a pé pela ponte D. Luís: a Ribeira, a Sé, a Livraria Lello ou um passeio de barco pelas seis pontes.",
+   "par": "Ribeira, caves de Vila Nova de Gaia, cruzeiro das seis pontes",
+   "alt": "",
+   "dor": "Vila Nova de Gaia"
+  },
+  {
+   "n": 5,
+   "t": "Gaia → Pinhão pela N222",
+   "km": "≈ 170",
+   "txt": "Saída cedo de Gaia pela N222, sempre junto ao Douro pela margem sul: Castelo de Paiva, Cinfães e Resende, com as cerejeiras e o rio lá em baixo. Almoço em Lamego e depois o troço mais famoso da N222, da Régua ao Pinhão, entre socalcos de vinha. Fim de tarde no miradouro de Casal de Loivos e numa quinta, com prova de vinhos.",
+   "par": "Castelo de Paiva, Cinfães, Resende, Lamego, Peso da Régua, Miradouro de Casal de Loivos",
+   "alt": "O rio Douro entre os socalcos de vinha, com um barco-hotel atracado",
+   "dor": "Pinhão"
+  },
+  {
+   "n": 6,
+   "t": "Pinhão → Belmonte",
+   "km": "234",
+   "txt": "Dia das aldeias históricas: Marialva, Castelo Rodrigo, a fortaleza de Almeida e Castelo Mendo, até Belmonte.",
+   "par": "Marialva, Castelo Rodrigo, Almeida, Castelo Mendo",
+   "alt": "",
+   "dor": "Belmonte"
+  },
+  {
+   "n": 7,
+   "t": "Belmonte → Marvão",
+   "km": "256",
+   "txt": "Castelo Novo, Monsanto entre penedos, as ruínas romanas de Idanha-a-Velha e Castelo de Vide. Subida a Marvão, vila amuralhada no alto da Serra de São Mamede.",
+   "par": "Castelo Novo, Monsanto, Idanha-a-Velha, Castelo de Vide",
+   "alt": "",
+   "dor": "Marvão"
+  },
+  {
+   "n": 8,
+   "t": "Marvão → Évora",
+   "km": "203",
+   "txt": "As fortificações de Elvas e Monsaraz sobre o Alqueva. Chegada a Évora a meio da tarde, com tempo para o centro histórico.",
+   "par": "Elvas, Monsaraz",
+   "alt": "",
+   "dor": "Évora"
+  },
+  {
+   "n": 9,
+   "t": "Évora → Lisboa",
+   "km": "204",
+   "txt": "Regresso pela serra da Arrábida: Palmela, Portinho da Arrábida, Sesimbra e Cabo Espichel. Chegada a Lisboa ao fim da tarde e entrega das motas.",
+   "par": "Palmela, Portinho da Arrábida, Sesimbra, Cabo Espichel",
+   "alt": "",
+   "dor": "Lisboa (fim do tour)"
+  }
+ ],
+ "douro": [
+  {
+   "n": 1,
+   "t": "Chegada a Gaia",
+   "km": null,
+   "txt": "Chegada ao hotel em Gaia ao longo da tarde, com estacionamento para as motas. Entrega do roadbook e do kit BAGS, briefing do tour e jantar de boas-vindas com vista para a Ribeira do Porto.",
+   "par": "Hotel junto ao rio em Vila Nova de Gaia",
+   "alt": "",
+   "dor": "Vila Nova de Gaia"
+  },
+  {
+   "n": 2,
+   "t": "Gaia → Pinhão pela N222",
+   "km": "≈ 165",
+   "txt": "Saída cedo pela N222, sempre junto ao Douro pela margem sul: Castelo de Paiva, Cinfães e Resende. Almoço em Lamego e depois o troço mais famoso da N222, da Régua ao Pinhão, entre socalcos de vinha. Fim de tarde no miradouro de Casal de Loivos e prova de vinhos na quinta.",
+   "par": "Castelo de Paiva, Cinfães, Resende, Lamego, Peso da Régua, Miradouro de Casal de Loivos",
+   "alt": "O rio Douro entre os socalcos de vinha, com um barco-hotel atracado",
+   "dor": "Pinhão (quinta no Douro)"
+  },
+  {
+   "n": 3,
+   "t": "Pinhão → Montalegre",
+   "km": "≈ 155",
+   "txt": "Subida do Douro para Trás-os-Montes: Favaios e o moscatel, Vila Real e as curvas do Parque Natural do Alvão até às Fisgas de Ermelo. Depois Ribeira de Pena e a barragem do Alto Rabagão, já no planalto do Barroso, com chegada a Montalegre e ao castelo.",
+   "par": "Favaios, Vila Real, Fisgas de Ermelo (Alvão), Ribeira de Pena, Barragem do Alto Rabagão",
+   "alt": "",
+   "dor": "Montalegre"
+  },
+  {
+   "n": 4,
+   "t": "Montalegre → Ponte de Lima pelo Gerês",
+   "km": "≈ 170",
+   "txt": "O dia do Gerês: Pitões das Júnias e o mosteiro, a barragem de Paradela, a Geira romana e a Portela do Homem. Uma volta curta pela Galiza, por Lobios, para entrar em Portugal pelo castelo e espigueiros do Lindoso e do Soajo. Descida por Arcos de Valdevez até Ponte de Lima, a vila mais antiga de Portugal.",
+   "par": "Pitões das Júnias, Paradela, Campo do Gerês, Portela do Homem, Lobios (Espanha), Lindoso, Soajo, Arcos de Valdevez",
+   "alt": "",
+   "dor": "Ponte de Lima"
+  },
+  {
+   "n": 5,
+   "t": "Ponte de Lima → Gaia pela costa",
+   "km": "≈ 185",
+   "txt": "A serra d\\'Arga até Caminha, na foz do Minho, e a descida pela costa: o miradouro de Santa Luzia em Viana do Castelo, Esposende e Vila do Conde. Entrada no Porto pela Foz do Douro, sem autoestrada. Jantar de despedida em Gaia.",
+   "par": "São João d\\'Arga, Caminha, Viana do Castelo (Santa Luzia), Esposende, Vila do Conde, Foz do Douro",
+   "alt": "",
+   "dor": "Vila Nova de Gaia"
+  },
+  {
+   "n": 6,
+   "t": "Partida",
+   "km": null,
+   "txt": "Pequeno-almoço e despedida.",
+   "par": "Pequeno-almoço no hotel",
+   "alt": "",
+   "dor": "—"
+  }
+ ],
+ "alentejo": [
+  {
+   "n": 1,
+   "t": "Chegada a Lisboa",
+   "km": null,
+   "txt": "Encontro em Lisboa ao fim do dia: entrega do roadbook e do kit BAGS, briefing e jantar de boas-vindas.",
+   "par": "Hotel em Lisboa",
+   "alt": "",
+   "dor": "Lisboa"
+  },
+  {
+   "n": 2,
+   "t": "Lisboa → Vila Nova de Milfontes",
+   "km": "≈ 195",
+   "txt": "Saída pela ponte Vasco da Gama até Palmela e a estrada da serra da Arrábida, com o mar lá em baixo. Ferry de Setúbal para Tróia e a península: Comporta, os arrozais e a costa até Sines e Porto Covo. Fim de tarde em Vila Nova de Milfontes, na foz do Mira.",
+   "par": "Palmela, Portinho da Arrábida, Setúbal (ferry), Tróia, Comporta, Sines, Porto Covo",
+   "alt": "",
+   "dor": "Vila Nova de Milfontes"
+  },
+  {
+   "n": 3,
+   "t": "Milfontes → Monchique pela Costa Vicentina",
+   "km": "≈ 190",
+   "txt": "A Costa Vicentina de norte a sul: Zambujeira do Mar, Odeceixe, Aljezur e as praias da Carrapateira até ao Cabo de São Vicente, o canto sudoeste da Europa. Volta para norte pela serra, por Marmelete, e subida à Fóia ao fim da tarde.",
+   "par": "Zambujeira do Mar, Odeceixe, Aljezur, Carrapateira, Cabo de São Vicente, Marmelete, Fóia",
+   "alt": "Motas BAGS no miradouro da Fóia, com a serra de Monchique em baixo",
+   "dor": "Monchique"
+  },
+  {
+   "n": 4,
+   "t": "Monchique → Mértola pela serra do Caldeirão",
+   "km": "≈ 200",
+   "txt": "O Algarve que pouca gente conhece: Silves e o castelo, Alte e Salir, e as curvas da serra do Caldeirão por Barranco do Velho e Cachopo. Alcoutim, à beira do Guadiana com Espanha do outro lado, e a estrada junto ao rio até Mértola.",
+   "par": "Silves, Alte, Salir, Barranco do Velho, Cachopo, Martim Longo, Alcoutim",
+   "alt": "",
+   "dor": "Mértola"
+  },
+  {
+   "n": 5,
+   "t": "Mértola → Évora pelo Alqueva",
+   "km": "≈ 200",
+   "txt": "Planícies do Baixo Alentejo até Serpa e Moura, e a grande albufeira do Alqueva por Mourão. Almoço em Monsaraz, a vila no alto sobre o lago. Chegada a Évora a meio da tarde, com tempo para o Templo romano e a Capela dos Ossos.",
+   "par": "Serpa, Moura, Mourão, Monsaraz",
+   "alt": "O Templo romano de Évora iluminado à noite",
+   "dor": "Évora (centro histórico)"
+  },
+  {
+   "n": 6,
+   "t": "Évora → Lisboa",
+   "km": "≈ 190",
+   "txt": "Último troço pelo Alentejo: Arraiolos e os tapetes, o castelo de Montemor-o-Novo e as lezírias do Sorraia em Coruche. Entrada em Lisboa pela ponte Vasco da Gama e chegada a Lisboa à hora de almoço.",
+   "par": "Arraiolos, Montemor-o-Novo, Coruche",
+   "alt": "",
+   "dor": "Fim do tour ao início da tarde"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+[
+ {"id":"grand","n":"Grand Tour","zona":"Portugal inteiro","d":15,"nt":14,"km":"≈ 2 475","par":"Lisboa","dia":"Sábado","img":"t-grand","s":[[5,1],[9,11]],
+  "lead":"A volta completa a Portugal: a N2 e a Serra da Estrela, o Porto e o Douro pela N222, as aldeias históricas, a raia alentejana, o Algarve, Sagres e Évora.",
+  "resumo":"A volta completa ao país num só tour: Sintra e Tomar, a N2 e o Piódão, a Serra da Estrela com noite na Torre, o Porto com um dia livre, o Douro, as aldeias históricas da Beira, Monsanto, Marvão e Monsaraz, o Guadiana, o Algarve, Sagres e Monchique, e Évora, de volta a Lisboa. Etapas até 300 km, 100% on-road.",
+  "nota":"O Grand Tour passou a 15 dias e o itinerário está a ser refeito. Abaixo fica a versão anterior, de 12 dias, como referência.",
+  "inc":["Guia BAGS em mota, todos os dias","Alojamento em 14 noites, com pequeno-almoço","Noite na Pousada da Serra da Estrela","Prova de vinhos numa quinta do Douro","Rotas para o GPS, enviadas antes da partida"]},
+ {"id":"essencial","n":"Portugal Essencial","zona":"Centro e Norte","d":9,"nt":8,"km":"≈ 1 825","par":"Lisboa","dia":"Sábado","img":"t-essencial","s":[[6,5],[10,2]],
+  "lead":"O melhor do interior em nove dias: Tomar, o Piódão e a Serra da Estrela, o Porto e o Douro, Monsanto, Marvão, Évora e a Arrábida.",
+  "resumo":"Um tour para quem quer conhecer o Portugal do interior a partir de Lisboa. Cada dia tem no máximo 300 km, com tempo para visitas, almoço e chegada ao hotel antes do fim da tarde. O guia BAGS segue na mota connosco e trata das paragens, dos alojamentos e das reservas para o grupo.",
+  "inc":["Guia BAGS em mota, todos os dias","Alojamento em 8 noites, com pequeno-almoço","Noite na Pousada da Serra da Estrela","Prova de vinhos numa quinta do Douro","Rotas para o GPS, enviadas antes da partida"]},
+ {"id":"douro","n":"Douro & Gerês","zona":"Norte","d":6,"nt":5,"km":"≈ 680","par":"Porto","dia":"Segunda","img":"t-douro","s":[[4,19],[5,24]],
+  "lead":"Uma semana no Norte: o Douro pela N222, o Alvão e o Barroso, o Gerês com uma volta pela Galiza e a costa do Minho.",
+  "resumo":"Um tour curto para quem tem uma semana e quer conhecer o Norte de mota. A partir do Porto, uma volta pelo Douro, Trás-os-Montes, o Gerês e o Minho, com etapas de 150 a 190 km e tempo para parar, almoçar com calma e chegar cedo ao hotel. O guia BAGS segue na mota connosco e trata das paragens, dos alojamentos e das reservas para o grupo.",
+  "inc":["Guia BAGS em mota, nos dias de condução","Alojamento em 5 noites, com pequeno-almoço","Noite numa quinta do Douro, com prova de vinhos","Jantar de boas-vindas e jantar de despedida","Kit BAGS e roadbook do tour","Rotas para o GPS, enviadas antes da partida"]},
+ {"id":"alentejo","n":"Alentejo & Vicentina","zona":"Sul","d":6,"nt":5,"km":"≈ 980","par":"Lisboa","dia":"Segunda","img":"t-alentejo","s":[[2,22],[11,8],[12,6]],
+  "lead":"A Arrábida e Tróia, a Costa Vicentina até Sagres, as serras de Monchique e do Caldeirão, o Guadiana e o Alqueva.",
+  "resumo":"Um tour curto pelo Sul, pensado para o outono, o inverno e a primavera, quando o Alentejo e o Algarve têm o melhor tempo para andar de mota. Etapas de cerca de 200 km pela costa, pelas serras e pela planície, com noite em vilas pequenas. O guia BAGS segue na mota connosco e trata das paragens, dos alojamentos e das reservas para o grupo.",
+  "inc":["Guia BAGS em mota, nos dias de condução","Alojamento em 5 noites, com pequeno-almoço","Ferry de Setúbal para Tróia","Jantar de boas-vindas","Kit BAGS e roadbook do tour","Rotas para o GPS, enviadas antes da partida"]}
+]

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BAGS Adventure Tours</title>
-<meta name="claude:search" content="Proposta de página inicial para um site de tours guiados de mota em Portugal. Foto grande de motociclistas no vale do Douro, cartões de tours com dias, quilómetros e meses, calendário anual 2027 com os tours a cores, autocolantes de viagens passadas, vídeos e formulário de contacto. Landing page de turismo de aventura, motorcycle tour website.">
+<meta name="claude:search" content="Proposta de página inicial para um site de tours guiados de mota em Portugal. Foto grande de motociclistas no vale do Douro, cartões de tours com dias, quilómetros e meses, calendário anual 2027 com os tours a cores, autocolantes de viagens passadas, galeria com vídeos do grupo e formulário de contacto. Landing page de turismo de aventura, motorcycle tour website.">
 <meta name="description" content="Tours guiados de mota pelas estradas mais bonitas de Portugal. 100% on-road, com guia BAGS. Saídas de Lisboa e do Porto em 2027.">
 <link rel="icon" type="image/png" href="img/logo.png">
 <style>
@@ -48,7 +48,7 @@ a{color:var(--gd)}
 </style>
 <header class="top"><div class="w">
   <a class="brand" href="#"><img src="img/logo.png" alt="BAGS"><span><b>BAGS</b><i>ADVENTURE TOURS</i></span></a>
-  <nav class="nav"><a href="#tours">Tours</a><a href="#calendario">Calendário</a><a href="#como">Como funciona</a><a href="#quem">Quem somos</a><a href="#videos">Vídeos</a></nav>
+  <nav class="nav"><a href="#tours">Tours</a><a href="#calendario">Calendário</a><a href="#como">Como funciona</a><a href="#quem">Quem somos</a><a href="#videos">Galeria</a></nav>
   <span class="lang"><b>PT</b> · EN</span>
   <a class="btn" href="#contacto">Contactar</a>
 </div></header>
@@ -215,7 +215,7 @@ a{color:var(--gd)}
 @media(max-width:700px){.gal{grid-template-columns:1fr 1fr;grid-template-rows:200px 140px 140px}.gal img:first-child{grid-column:1/3;grid-row:auto}}
 </style>
 <section class="sec" id="videos"><div class="w">
-  <div class="hd"><div><h2>Vê a estrada antes de reservar</h2><p class="lead">Filmamos as nossas viagens. Antes de marcares, podes ver no YouTube as estradas por onde vamos passar.</p></div><a class="btn o" style="color:var(--gd)" href="https://www.youtube.com/@BAGS-333">Canal @BAGS-333 →</a></div>
+  <div class="hd"><div><h2>Na estrada com a BAGS</h2><p class="lead">Algumas das viagens que fizemos em grupo, do Norte de Portugal à Andaluzia. Os tours são outros, mas o espírito é o mesmo.</p></div><a class="btn o" style="color:var(--gd)" href="https://www.youtube.com/@BAGS-333">Mais no YouTube →</a></div>
   <div class="vg" id="vg"></div>
   <div class="gal" id="gal"></div>
 </div></section>
@@ -329,12 +329,13 @@ const T=[
  {id:"alentejo",n:"Alentejo & Vicentina",zona:"Sul",d:6,nt:5,km:"≈ 980",par:"Lisboa",dia:"segunda",img:"t-alentejo",c:"#e8794a",s:[[2,22],[11,8],[12,6]],tag:"Tour de inverno",f:["curto","inverno"],
   txt:"A Arrábida e Tróia, a Costa Vicentina até Sagres, as serras de Monchique e do Caldeirão, o Guadiana e o Alqueva."}
 ];
-const meses=t=>{const m=[...new Set(t.s.map(x=>x[0]-1))].map(i=>MES[i]);const s=m.length>1?m.slice(0,-1).join(", ")+" e "+m.at(-1):m[0];return s[0].toUpperCase()+s.slice(1)};
+const cap=s=>s[0].toUpperCase()+s.slice(1);
+const meses=t=>{const m=[...new Set(t.s.map(x=>x[0]-1))].map(i=>cap(MES[i]));return m.length>1?m.slice(0,-1).join(", ")+" e "+m.at(-1):m[0]};
 const $=i=>document.getElementById(i);
 const wa=WA?`https://wa.me/${WA}?text=${encodeURIComponent("Olá! Tenho interesse num tour BAGS.")}`:"#contacto";
 $("wa").href=wa;$("wa2").href=wa;if(WA)$("wanum").textContent="+"+WA.replace(/^(\d{3})(\d{3})(\d{3})(\d{3})$/,"$1 $2 $3 $4");
 
-$("mini").innerHTML=T.map(t=>`<a class="mc" href="#t-${t.id}"><div class="ph" style="background-image:url(img/${t.img}.jpg)"><span>${t.d} dias</span></div><div class="tx"><small>${t.zona}</small><h3>${t.n}</h3><p>${meses(t)}</p></div></a>`).join("");
+$("mini").innerHTML=T.map(t=>`<a class="mc" href="tour-${t.id}.html"><div class="ph" style="background-image:url(img/${t.img}.jpg)"><span>${t.d} dias</span></div><div class="tx"><small>${t.zona}</small><h3>${t.n}</h3><p>${meses(t)}</p></div></a>`).join("");
 
 $("inc").innerHTML=[["guia","Guia BAGS","em mota, todos os dias"],["road","100% on-road","estradas nacionais e de serra"],["bed","Hotéis escolhidos","com lugar para as motas"],["moto","Mota própria","ou alugada"],["cafe","Pausas regulares","ao ritmo do grupo"],["gps","Rota no GPS","antes da partida"]]
  .map(([i,b,s])=>`<li>${svg(i)}<b>${b}</b>${s}</li>`).join("");
@@ -349,7 +350,7 @@ const draw=()=>{
   <div class="spec"><div>${svg("cal")}<b>${t.d} dias</b>${t.nt} noites</div><div>${svg("km")}<b>${t.km} km</b>100% on-road</div><div>${svg("pin")}<b>${t.par}</b>partida e chegada</div><div>${svg("road")}<b>${t.dia}</b>dia de partida</div></div>
   <div class="when"><b>${meses(t)}</b> · encontro na véspera para o briefing e o jantar</div>
   <p class="rent">${svg("moto")}Sem mota? Ajudamos-te com os contactos para alugar uma.</p>
-  <div class="ft"><span class="price">Desde <b>— €</b> com mota própria</span><a class="btn" href="#contacto" data-t="${t.n}">Ver tour →</a></div></div></article>`).join("");
+  <div class="ft"><span class="price">Desde <b>— €</b> com mota própria</span><a class="btn" href="tour-${t.id}.html">Ver tour →</a></div></div></article>`).join("");
 };
 draw();
 $("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cur=b.dataset.f;draw()}});
@@ -363,10 +364,10 @@ $("yr").innerHTML=MES.map((nm,mi)=>{
  const first=new Date(Y,mi,1),off=(first.getDay()+6)%7,n=new Date(Y,mi+1,0).getDate();
  let cells="STQQSSD".split("").map(x=>`<b>${x}</b>`).join("")+"<span></span>".repeat(off);
  for(let d=1;d<=n;d++){const v=day.get(new Date(Y,mi,d).toDateString());cells+=v?(v.e?`<span class="e" style="--c:${v.t.c}" title="Véspera do ${v.t.n}">${d}</span>`:`<span class="t" style="background:${v.t.c}" title="${v.t.n}">${d}</span>`):`<span>${d}</span>`}
- const trips=T.flatMap(t=>t.s.filter(s=>s[0]===mi+1).map(s=>`<div class="tr" style="--c:${t.c}"><a href="#t-${t.id}" style="--c:${t.c}">${t.n} <small>${fmt(s[0],s[1],t.d)} · ${t.d} dias</small></a><a class="ct2" href="#contacto" data-t="${t.n}">Contactar →</a></div>`)).join("");
+ const trips=T.flatMap(t=>t.s.filter(s=>s[0]===mi+1).map(s=>`<div class="tr" style="--c:${t.c}"><a href="tour-${t.id}.html" style="--c:${t.c}">${t.n} <small>${fmt(s[0],s[1],t.d)} · ${t.d} dias</small></a><a class="ct2" href="#contacto" data-t="${t.n}">Contactar →</a></div>`)).join("");
  return `<div class="mo${mi===6||mi===7?" off":""}${trips?"":" empty"}"><h3>${nm}</h3><div class="dg">${cells}</div>${trips?`<div class="trips">${trips}</div>`:""}</div>`}).join("");
 
-$("steps").innerHTML=[["Escolhe o tour","Vê as datas de 2027 e os vídeos das estradas. Se tiveres dúvidas sobre o ritmo ou a mota, pergunta-nos."],["Reserva o lugar","Envia-nos o pedido. Mandamos o programa dia a dia, o preço e o que está incluído, e confirmamos o teu lugar."],["Aparece e conduz","Uns dias antes recebes a rota para o GPS. Na véspera juntamo-nos para o briefing e o jantar, e no dia seguinte saímos juntos."]]
+$("steps").innerHTML=[["Escolhe o tour","Vê as datas de 2027 e o itinerário dia a dia de cada tour. Se tiveres dúvidas sobre o ritmo ou a mota, pergunta-nos."],["Reserva o lugar","Envia-nos o pedido. Mandamos o programa dia a dia, o preço e o que está incluído, e confirmamos o teu lugar."],["Aparece e conduz","Uns dias antes recebes a rota para o GPS. Na véspera juntamo-nos para o briefing e o jantar, e no dia seguinte saímos juntos."]]
  .map(([h,p])=>`<div class="st"><h3>${h}</h3><p>${p}</p></div>`).join("");
 
 $("stk").innerHTML=[["mar26","Marrocos 2026"],["andaluzia","Andaluzia 2026"],["n2","N2 2026"],["arrabida","Arrábida 2026"],["picos","Picos da Europa 2025"],["rnorte","Rota Norte 2024"],["lal24","Lés-a-Lés 2024"],["alqueva","Alqueva 2023"],["badajoz","Badajoz 2023"],["lal23","Lés-a-Lés 2023"]]
@@ -380,7 +381,8 @@ $("fq").innerHTML=[["Que experiência preciso de ter?","Os tours são 100% on-ro
  .map(([q,a],i)=>`<details${i?"":" open"}><summary>${q}</summary><p>${a}</p></details>`).join("");
 
 $("tour").innerHTML=["Ainda não sei",...T.map(t=>t.n),"Tour por medida"].map(n=>`<option>${n}</option>`).join("");
-$("ftours").innerHTML=T.map(t=>`<a href="#t-${t.id}">${t.n}</a>`).join("");
+$("ftours").innerHTML=T.map(t=>`<a href="tour-${t.id}.html">${t.n}</a>`).join("");
+try{const v=sessionStorage.getItem("bags_tour");if(v){$("tour").value=v;sessionStorage.removeItem("bags_tour")}}catch(_){}
 document.addEventListener("click",e=>{const a=e.target.closest("[data-t]");if(a)$("tour").value=a.dataset.t});
 $("f").addEventListener("submit",e=>{e.preventDefault();const o=$("ok");o.hidden=false;o.textContent="Esta é uma pré-visualização: o formulário ainda não envia. No site final, o pedido segue para bagsadventuretours@gmail.com.";});
 }
