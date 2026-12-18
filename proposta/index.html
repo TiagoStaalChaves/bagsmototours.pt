@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BAGS Adventure Tours</title>
+<meta name="claude:search" content="Proposta de página inicial para um site de tours guiados de mota em Portugal. Foto grande de motociclistas no vale do Douro, cartões de tours com dias, quilómetros e datas, calendário 2027, autocolantes de viagens passadas, vídeos e formulário de contacto. Landing page de turismo de aventura, motorcycle tour website.">
+<meta name="description" content="Tours guiados de mota pelas estradas nacionais mais bonitas de Portugal, sem autoestradas. Mota própria ou alugada. Saídas de Lisboa e do Porto em 2027.">
+<link rel="icon" type="image/png" href="img/logo.png">
+<style>
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(fonts/barlow-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:600;font-display:swap;src:url(fonts/barlow-condensed-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#f4f2ec,#141413);--card:light-dark(#fff,#1f1f1d);--ink:light-dark(#1b1b1a,#efede6);--mut:light-dark(#5c5a55,#aaa79e);--line:light-dark(#dedbd2,#33322e);--g:#5a8c2a;--gl:#8cc152;--gd:light-dark(#44701f,#8cc152);--y:#f2c230;--dark:#1b1b1a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:700;text-transform:uppercase;line-height:1;margin:0;letter-spacing:.01em}
+h2{font-size:clamp(40px,6vw,64px)}
+a{color:var(--gd)}
+.w{max-width:1240px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left))}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:6px;background:var(--g);color:#fff;font:700 18px "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#44701f}.btn.o{background:transparent;border:2px solid currentColor}
+.sec{padding-block:88px}.lead{color:var(--mut);max-width:38em;margin:14px 0 0}
+.note{font-size:13px;color:var(--mut)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--dark);color:#fff}
+.top .w{display:flex;align-items:center;gap:20px;min-height:68px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;margin-right:auto}
+.brand img{width:46px;height:46px}
+.brand b{display:block;font:700 23px/1 "Barlow Condensed";letter-spacing:.06em}
+.brand i{font:600 13px/1.2 "Barlow Condensed";font-style:normal;letter-spacing:.18em;color:var(--gl)}
+.nav{display:flex;gap:22px}
+.nav a{color:#e9e7e1;text-decoration:none;font:600 17px "Barlow Condensed";letter-spacing:.05em;text-transform:uppercase}
+.nav a:hover{color:var(--gl)}
+.lang{font-size:14px;color:#aaa79e}.lang b{color:#fff}
+.top .btn{min-height:42px;font-size:16px}
+@media(max-width:900px){.nav{display:none}}
+@media(max-width:520px){.top .btn{display:none}}
+</style>
+<header class="top"><div class="w">
+  <a class="brand" href="#"><img src="img/logo.png" alt="BAGS"><span><b>BAGS</b><i>ADVENTURE TOURS</i></span></a>
+  <nav class="nav"><a href="#tours">Tours</a><a href="#calendario">Calendário</a><a href="#como">Como funciona</a><a href="#quem">Quem somos</a><a href="#videos">Vídeos</a></nav>
+  <span class="lang"><b>PT</b> · EN</span>
+  <a class="btn" href="#contacto">Pedir lugar</a>
+</div></header>
+
+<style>
+.hero{position:relative;background:var(--dark) url(img/hero-douro.jpg) center 60%/cover;color:#fff;padding:clamp(70px,12vw,140px) 0 190px}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,20,19,.88),rgba(20,20,19,.55) 55%,rgba(20,20,19,.15))}
+.hero .w{position:relative}
+.kick{font:600 18px "Barlow Condensed";letter-spacing:.12em;color:var(--gl);margin:0 0 14px}
+.hero h1{font-size:clamp(50px,13vw,150px);line-height:.88}
+.hero h1 span{display:block;color:var(--gl)}
+.hero p.sub{font-size:20px;max-width:30em;color:#e9e7e1;margin:22px 0 28px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn.o{color:#fff}
+.mini{position:relative;margin-top:-150px;z-index:2}
+.mini .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.mc{display:block;background:var(--card);color:var(--ink);text-decoration:none;border-radius:12px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.25);transition:transform .2s}
+.mc:hover{transform:translateY(-4px)}
+.mc .ph{position:relative;height:150px;background:center/cover}
+.mc .ph span{position:absolute;left:10px;top:10px;background:var(--dark);color:#fff;font:700 15px "Barlow Condensed";letter-spacing:.06em;padding:4px 10px;border-radius:4px}
+.mc .tx{padding:12px 14px 14px}
+.mc small{display:block;font:600 13px "Barlow Condensed";letter-spacing:.12em;color:var(--gd);text-transform:uppercase}
+.mc h3{font-size:27px;color:var(--g)}
+.mc p{margin:4px 0 0;font-size:14px;color:var(--mut)}
+@media(max-width:980px){.mini .row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(230px,70%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.mc{scroll-snap-align:start}}
+</style>
+<section class="hero">
+  <div class="w">
+    <p class="kick">Tours guiados de mota · Portugal 2027</p>
+    <h1>Sem autoestradas.<span>Só Portugal.</span></h1>
+    <p class="sub">Nacionais, serras e o Douro pela N222, com quem anda nestas estradas há anos. Traga a sua mota ou alugue uma connosco.</p>
+    <div class="ctas"><a class="btn" href="#tours">Ver os 4 tours →</a><a class="btn o" href="#calendario">Calendário 2027</a></div>
+  </div>
+</section>
+<div class="mini"><div class="w"><div class="row" id="mini"></div></div></div>
+
+<style>
+.inc{padding-block:48px 8px}
+.inc ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;border-block:1px solid var(--line);padding-block:26px}
+.inc li{display:flex;flex-direction:column;gap:6px;font-size:15px;line-height:1.3;color:var(--mut)}
+.inc svg{width:30px;height:30px;stroke:var(--g);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.inc b{font:700 19px "Barlow Condensed";letter-spacing:.04em;text-transform:uppercase;color:var(--ink)}
+@media(max-width:980px){.inc ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.inc ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="inc"><div class="w"><ul id="inc"></ul></div></section>
+
+<style>
+.hd{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:600 16px "Barlow Condensed";letter-spacing:.06em;text-transform:uppercase;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--dark);color:#fff;border-color:var(--dark)}
+.tl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.tc{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.tc .ph{position:relative;aspect-ratio:16/9;background:center/cover}
+.badge{position:absolute;top:14px;font:700 15px "Barlow Condensed";letter-spacing:.06em;text-transform:uppercase;padding:5px 11px;border-radius:4px}
+.badge.l{left:14px;background:var(--dark);color:#fff}.badge.r{right:14px;background:var(--y);color:#1b1b1a}
+.tc .bd{padding:22px 24px 24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.tc small{font:600 14px "Barlow Condensed";letter-spacing:.12em;color:var(--gd);text-transform:uppercase}
+.tc h3{font-size:clamp(34px,4vw,44px);color:var(--g)}
+.tc p{margin:0;color:var(--mut)}
+.spec{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding-block:14px;border-block:1px solid var(--line)}
+.spec div{display:flex;flex-direction:column;gap:2px;font-size:13px;color:var(--mut);line-height:1.2}
+.spec svg{width:24px;height:24px;stroke:var(--g);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:4px}
+.spec b{font:700 18px "Barlow Condensed";letter-spacing:.03em;text-transform:uppercase;color:var(--ink)}
+.dates{display:flex;flex-wrap:wrap;gap:6px}
+.dates span{background:var(--g);color:#fff;font:600 15px "Barlow Condensed";letter-spacing:.04em;padding:4px 10px;border-radius:4px}
+.tc .ft{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-top:auto}
+.price{font-size:14px;color:var(--mut)}.price b{font:700 26px "Barlow Condensed";color:var(--ink)}
+@media(max-width:860px){.tl{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.spec{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="sec" id="tours"><div class="w">
+  <div class="hd"><div><h2>Os nossos tours</h2><p class="lead">Quatro tours em Portugal, de 6 a 12 dias, sempre com partida ao sábado.</p></div>
+  <div class="chips" id="chips"></div></div>
+  <div class="tl" id="tl"></div>
+  <p class="note" style="margin-top:14px">Preços ainda por definir.</p>
+</div></section>
+
+<style>
+.cal{background:var(--dark);color:#fff}
+.cal .lead{color:#c9c6bd}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin:34px 0 10px;font:600 14px "Barlow Condensed";letter-spacing:.08em;text-transform:uppercase;color:#8c8a83;text-align:center}
+.months span{padding:8px 0;border-radius:4px;background:#262523}.months span.on{background:var(--g);color:#fff}.months span.off{background:transparent;text-decoration:line-through}
+.cl{display:grid;gap:8px;margin-top:22px}
+.cr{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:16px;align-items:center;background:#262523;border-radius:10px;padding:14px 18px}
+.cr b{font:700 24px "Barlow Condensed";letter-spacing:.03em}.cr small{display:block;color:#8c8a83;font-size:13px}
+.cr .n{font:700 22px "Barlow Condensed";letter-spacing:.03em;text-transform:uppercase}.cr .n i{font:400 15px Barlow;color:#aaa79e;text-transform:none;letter-spacing:0}
+.cr a{color:var(--gl);font:600 16px "Barlow Condensed";letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+@media(max-width:640px){.cr{grid-template-columns:minmax(0,1fr) auto}.cr .n{grid-column:1/-1;grid-row:2}.months{grid-template-columns:repeat(6,minmax(0,1fr))}}
+</style>
+<section class="sec cal" id="calendario"><div class="w">
+  <h2>Calendário 2027</h2>
+  <p class="lead">Nove saídas, todas ao sábado de manhã. Em julho e agosto não há tours, por causa do calor. Para grupos de amigos marcamos datas à medida.</p>
+  <div class="months" id="months"></div>
+  <div class="cl" id="cl"></div>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px;counter-reset:s}
+.st{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px}
+.st::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--g);color:#fff;font:700 28px "Barlow Condensed";margin-bottom:16px}
+.st h3{font-size:30px}.st p{margin:8px 0 0;color:var(--mut)}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="como"><div class="w">
+  <h2>Como funciona</h2>
+  <div class="steps" id="steps"></div>
+</div></section>
+
+<style>
+.quem{background:var(--g);color:#fff}
+.qg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
+.qg img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.quem p{font-size:19px;max-width:34em}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:26px 0}
+.nums div{border-top:2px solid rgba(255,255,255,.5);padding-top:10px;font-size:15px;line-height:1.3}
+.nums b{display:block;font:700 52px/1 "Barlow Condensed"}
+.stk{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.stk img{width:78px;height:78px;object-fit:contain;filter:drop-shadow(0 4px 6px rgba(0,0,0,.3));transition:transform .2s}
+.stk img:nth-child(odd){transform:rotate(-6deg)}.stk img:nth-child(even){transform:rotate(5deg)}
+.stk img:hover{transform:scale(1.15) rotate(0)}
+@media(max-width:860px){.qg{grid-template-columns:minmax(0,1fr)}.qg img{aspect-ratio:4/3}}
+</style>
+<section class="sec quem" id="quem"><div class="w qg">
+  <img src="img/equipa.jpg" alt="O Tiago e o João, com a t-shirt BAGS, num café de bomba de gasolina a meio de um passeio">
+  <div>
+    <h2>Quem vai convosco</h2>
+    <p>Somos a BAGS, um grupo de amigos que anda de mota junto desde 2023. Do Lés-a-Lés a Marrocos, conhecemos as estradas, os cafés de beira de estrada e os miradouros onde vale a pena parar. Agora levamos quem quiser vir.</p>
+    <div class="nums"><div><b>2023</b>a rodar juntos</div><div><b>14</b>passeios em grupo</div><div><b>20</b>riders no grupo BAGS</div></div>
+    <div class="stk" id="stk"></div>
+    <p class="note" style="color:#e8efe0;margin-top:8px">Os autocolantes das viagens que já fizemos juntos.</p>
+  </div>
+</div></section>
+
+<style>
+.vg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:30px}
+.vc{display:block;text-decoration:none;color:var(--ink)}
+.vc .th{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000}
+.vc img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.vc:hover img{transform:scale(1.04)}
+.vc .pl{position:absolute;inset:auto auto 12px 12px;width:52px;height:52px;border-radius:50%;background:#e62117;display:grid;place-items:center}
+.vc .pl::after{content:"";border-left:16px solid #fff;border-block:10px solid transparent;margin-left:4px}
+.vc b{display:block;margin-top:10px;font:700 22px "Barlow Condensed";text-transform:uppercase}
+.vc small{color:var(--mut);font-size:14px}
+@media(max-width:860px){.vg{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(240px,80%);overflow-x:auto;scroll-snap-type:x mandatory}.vc{scroll-snap-align:start}}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:220px 220px;gap:10px;margin-top:40px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+.gal img:first-child{grid-row:1/3}
+@media(max-width:700px){.gal{grid-template-columns:1fr 1fr;grid-template-rows:200px 140px 140px}.gal img:first-child{grid-column:1/3;grid-row:auto}}
+</style>
+<section class="sec" id="videos"><div class="w">
+  <div class="hd"><div><h2>Veja a estrada antes de reservar</h2><p class="lead">Filmamos as nossas viagens. Antes de marcar, pode ver no YouTube as estradas por onde vamos passar.</p></div><a class="btn o" style="color:var(--gd)" href="https://www.youtube.com/@BAGS-333">Canal @BAGS-333 →</a></div>
+  <div class="vg" id="vg"></div>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<style>
+.faq{background:var(--card);border-block:1px solid var(--line)}
+.fq{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:40px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font:700 22px "Barlow Condensed";letter-spacing:.02em;text-transform:uppercase;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--g)}details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--mut)}
+@media(max-width:860px){.fq{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec faq"><div class="w fq">
+  <div><h2>Perguntas frequentes</h2><p class="lead">O que mais nos perguntam sobre os tours.</p></div>
+  <div id="fq"></div>
+</div></section>
+
+<style>
+.ct{background:var(--dark);color:#fff}
+.cg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px}
+.ct .lead{color:#c9c6bd}
+.cx{display:flex;flex-direction:column;gap:10px;margin-top:24px}
+.cx a{color:#fff;text-decoration:none;border:1px solid #3a3936;border-radius:999px;padding:10px 18px;align-self:flex-start}
+.cx a b{color:var(--gl);margin-right:8px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#c9c6bd}
+.full{grid-column:1/-1}
+input,select,textarea{font:16px Barlow,sans-serif;color:#1b1b1a;background:#fff;border:0;border-radius:6px;padding:12px;min-height:46px}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--gl)}
+.ck{flex-direction:row;align-items:flex-start;font-weight:400;gap:10px}.ck input{min-height:auto;width:20px;height:20px;margin-top:2px}
+#ok{grid-column:1/-1;margin:0;color:var(--gl);font-weight:600}
+@media(max-width:860px){.cg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec ct" id="contacto"><div class="w cg">
+  <div>
+    <h2>Venha rodar connosco</h2>
+    <p class="lead">Diga-nos que tour lhe interessa e em que data. Respondemos com o programa completo, o preço e o que está incluído.</p>
+    <div class="cx">
+      <a href="mailto:bagsadventuretours@gmail.com"><b>Email</b>bagsadventuretours@gmail.com</a>
+      <a href="https://www.instagram.com/bags333.pt/"><b>Instagram</b>@bags333.pt</a>
+      <a href="https://www.youtube.com/@BAGS-333"><b>YouTube</b>@BAGS-333</a>
+    </div>
+  </div>
+  <form id="f">
+    <label>Nome<input id="nome" name="nome" autocomplete="name" required></label>
+    <label>Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+    <label>Telefone<input id="tel" name="tel" type="tel" autocomplete="tel"></label>
+    <label>Tour<select id="tour" name="tour"></select></label>
+    <label>Mota<select id="mota" name="mota"><option>Levo a minha mota</option><option>Quero alugar uma mota</option><option>Ainda não sei</option></select></label>
+    <label>Vai com pendura?<select id="pendura" name="pendura"><option>Não</option><option>Sim</option></select></label>
+    <label class="full">Mensagem<textarea id="msg" name="msg" rows="4"></textarea></label>
+    <label class="full ck"><input id="priv" type="checkbox" required> Li a política de privacidade e autorizo o contacto sobre este pedido.</label>
+    <button class="btn full" type="submit">Enviar pedido →</button>
+    <p id="ok" hidden></p>
+  </form>
+</div></section>
+
+<style>
+.foot{background:#121211;color:#aaa79e;font-size:15px;padding-block:48px 28px}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:28px}
+.foot h4{margin:0 0 10px;color:#fff;font:700 18px "Barlow Condensed";letter-spacing:.06em;text-transform:uppercase}
+.foot a{color:#c9c6bd;text-decoration:none;display:block;padding:3px 0}.foot a:hover{color:var(--gl)}
+.legal{margin-top:34px;padding-top:18px;border-top:1px solid #2e2d2a;font-size:13px;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:760px){.fg{grid-template-columns:1fr 1fr}}
+</style>
+<footer class="foot"><div class="w">
+  <div class="fg">
+    <div><a class="brand" href="#"><img src="img/logo.png" alt="BAGS"><span><b>BAGS</b><i>ADVENTURE TOURS</i></span></a><p>Tours guiados de mota em Portugal.<br>Almancil, Algarve</p></div>
+    <div><h4>Tours</h4><div id="ftours"></div></div>
+    <div><h4>BAGS</h4><a href="https://www.youtube.com/@BAGS-333">YouTube</a><a href="https://www.instagram.com/bags333.pt/">Instagram</a><a href="https://bags333.pt">Grupo BAGS</a></div>
+    <div><h4>Informação</h4><a href="#">Termos e condições</a><a href="privacidade.html">Privacidade e cookies</a><a href="https://www.livroreclamacoes.pt">Livro de Reclamações</a></div>
+  </div>
+  <div class="legal"><span>Impulso Invicto – Unipessoal, Lda. · Empresa de animação turística · RNAAT n.º por atribuir</span><span>© 2027 BAGS Adventure Tours</span></div>
+</div></footer>
+
+<script>
+{
+const I={
+ guia:'<circle cx="12" cy="7" r="3.5"/><path d="M5 21c0-4 3-7 7-7s7 3 7 7"/>',
+ road:'<path d="M8 3 4 21M16 3l4 18M12 4v3M12 11v3M12 18v2"/>',
+ bed:'<path d="M3 18V7M3 13h18v5M21 18v-3a3 3 0 0 0-3-3h-8v1"/><circle cx="7" cy="10" r="1.6"/>',
+ moto:'<circle cx="5.5" cy="16.5" r="3.5"/><circle cx="18.5" cy="16.5" r="3.5"/><path d="M5.5 16.5 9 10h5l4.5 6.5M14 10l-2-4h3"/>',
+ gps:'<path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+ cafe:'<path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM16 10h2a2 2 0 0 1 0 4h-2M8 3v3M12 3v3"/>',
+ cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+ km:'<path d="M3 17a9 9 0 0 1 18 0"/><path d="M12 17l4-5"/>',
+ pin:'<path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>'
+};
+const svg=k=>`<svg viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg>`;
+const T=[
+ {id:"grand",n:"Grand Tour",zona:"Portugal inteiro",d:12,nt:11,km:"≈ 2 475",par:"Lisboa",img:"t-grand",dates:["1–12 maio","11–22 setembro"],tag:"A volta completa",f:["longo"],
+  txt:"A volta completa a Portugal: a N2 e a Serra da Estrela, o Porto e o Douro pela N222, as aldeias históricas, a raia alentejana, o Algarve, Sagres e Évora."},
+ {id:"essencial",n:"Portugal Essencial",zona:"Centro e Norte",d:9,nt:8,km:"≈ 1 825",par:"Lisboa",img:"t-essencial",dates:["5–13 junho","2–10 outubro"],tag:"",f:["longo"],
+  txt:"O melhor do interior em nove dias: Tomar, o Piódão e a Serra da Estrela, o Porto e o Douro, Monsanto, Marvão, Évora e a Arrábida."},
+ {id:"douro",n:"Douro & Gerês",zona:"Norte",d:6,nt:5,km:"≈ 680",par:"Porto",img:"t-douro",dates:["17–22 abril","22–27 maio"],tag:"Ideal para começar",f:["curto"],
+  txt:"Uma semana no Norte: o Douro pela N222, o Alvão e o Barroso, o Gerês com uma volta pela Galiza e a costa do Minho."},
+ {id:"alentejo",n:"Alentejo & Vicentina",zona:"Sul",d:6,nt:5,km:"≈ 980",par:"Lisboa",img:"t-alentejo",dates:["20–25 fevereiro","6–11 novembro","4–9 dezembro"],tag:"Tour de inverno",f:["curto","inverno"],
+  txt:"A Arrábida e Tróia, a Costa Vicentina até Sagres, as serras de Monchique e do Caldeirão, o Guadiana e o Alqueva."}
+];
+const C=[["20–25 fev","sáb a qui","alentejo",1],["17–22 abr","sáb a qui","douro",3],["1–12 mai","sáb a qua","grand",4],["22–27 mai","sáb a qui","douro",4],["5–13 jun","sáb a dom","essencial",5],["11–22 set","sáb a qua","grand",8],["2–10 out","sáb a dom","essencial",9],["6–11 nov","sáb a qui","alentejo",10],["4–9 dez","sáb a qui","alentejo",11]];
+const byId=Object.fromEntries(T.map(t=>[t.id,t]));
+const $=i=>document.getElementById(i);
+
+$("mini").innerHTML=T.map(t=>`<a class="mc" href="#t-${t.id}"><div class="ph" style="background-image:url(img/${t.img}.jpg)"><span>${t.d} dias</span></div><div class="tx"><small>${t.zona}</small><h3>${t.n}</h3><p>${t.dates[0]}${t.dates.length>1?" · +"+(t.dates.length-1)+" data"+(t.dates.length>2?"s":""):""}</p></div></a>`).join("");
+
+$("inc").innerHTML=[["guia","Guia BAGS","em mota, todos os dias"],["road","Sem autoestradas","nacionais, serras e N222"],["bed","Hotéis escolhidos","com lugar para as motas"],["moto","Mota própria","ou alugada connosco"],["cafe","Pausa a cada 1h30","café, bomba ou miradouro"],["gps","Rota no GPS","entregue depois da inscrição"]]
+ .map(([i,b,s])=>`<li>${svg(i)}<b>${b}</b>${s}</li>`).join("");
+
+const F=[["todos","Todos"],["curto","6 dias"],["longo","9 a 12 dias"],["inverno","Inverno"]];
+let cur="todos";
+const draw=()=>{
+ $("chips").innerHTML=F.map(([k,l])=>`<button type="button" data-f="${k}" aria-pressed="${k===cur}">${l}</button>`).join("");
+ $("tl").innerHTML=T.filter(t=>cur==="todos"||t.f.includes(cur)).map(t=>`<article class="tc" id="t-${t.id}">
+  <div class="ph" style="background-image:url(img/${t.img}.jpg)"><span class="badge l">${t.d} dias</span>${t.tag?`<span class="badge r">${t.tag}</span>`:""}</div>
+  <div class="bd"><small>${t.zona} · ${t.par} → ${t.par}</small><h3>${t.n}</h3><p>${t.txt}</p>
+  <div class="spec"><div>${svg("cal")}<b>${t.d} dias</b>${t.nt} noites</div><div>${svg("km")}<b>${t.km} km</b>só alcatrão</div><div>${svg("pin")}<b>${t.par}</b>partida e chegada</div><div>${svg("road")}<b>Nacionais</b>sem autoestradas</div></div>
+  <div class="dates">${t.dates.map(d=>`<span>${d}</span>`).join("")}</div>
+  <div class="ft"><span class="price">Desde <b>— €</b> com mota própria</span><a class="btn" href="#contacto" data-t="${t.n}">Ver tour →</a></div></div></article>`).join("");
+};
+draw();
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cur=b.dataset.f;draw()}});
+
+const on=new Set(C.map(c=>c[3]));
+$("months").innerHTML="jan fev mar abr mai jun jul ago set out nov dez".split(" ").map((m,i)=>`<span class="${on.has(i)?"on":(i===6||i===7)?"off":""}">${m}</span>`).join("");
+$("cl").innerHTML=C.map(([d,w,id])=>{const t=byId[id];return `<div class="cr"><div><b>${d}</b><small>${w}</small></div><div class="n">${t.n} <i>· ${t.d} dias · ${t.km} km · ${t.par}</i></div><a href="#contacto" data-t="${t.n}">Pedir lugar →</a></div>`}).join("");
+
+$("steps").innerHTML=[["Escolha o tour","Veja as datas de 2027 e os vídeos das estradas. Se tiver dúvidas sobre o ritmo ou a mota, pergunte-nos."],["Reserve o lugar","Envie-nos o pedido. Mandamos o programa dia a dia, o preço e o que está incluído, e confirmamos o seu lugar."],["Apareça e conduza","Recebe a rota para o GPS antes da partida. No sábado às 8h00 saímos juntos; do resto tratamos nós."]]
+ .map(([h,p])=>`<div class="st"><h3>${h}</h3><p>${p}</p></div>`).join("");
+
+$("stk").innerHTML=[["mar26","Marrocos 2026"],["andaluzia","Andaluzia 2026"],["n2","N2 2026"],["arrabida","Arrábida 2026"],["mst25","Marrocos 2025"],["picos","Picos da Europa 2025"],["rnorte","Rota Norte 2024"],["lal24","Lés-a-Lés 2024"],["alqueva","Alqueva 2023"],["badajoz","Badajoz 2023"]]
+ .map(([k,a])=>`<img src="img/b-${k}.png" alt="${a}" title="${a}">`).join("");
+
+$("vg").innerHTML=[["N2_Ep1_final","https://www.youtube.com/watch?v=bfxOkx8pSV0","N2 · Episódio 1","A Estrada Nacional 2, de Faro para norte"],["Rota_Norte_Ep1","https://www.youtube.com/watch?v=5TncpSh_hnc","Rota Norte · Episódio 1","Serras e estradas do Norte de Portugal"],["Andaluzia_Ep1_final","https://www.youtube.com/watch?v=42ZQ2zG_Jao","Andaluzia · Episódio 1","De Sevilha a Antequera"]]
+ .map(([i,u,b,s])=>`<a class="vc" href="${u}"><div class="th"><img src="img/v-${i}.jpg" alt=""><span class="pl"></span></div><b>${b}</b><small>${s}</small></a>`).join("");
+$("gal").innerHTML=[["g-pinhao","O Douro e os socalcos de vinha no Pinhão"],["g-tomar","Tomar ao anoitecer, com o castelo iluminado"],["g-algarve","Motas num miradouro da costa do Algarve"],["g-evora","O Templo romano de Évora à noite"],["t-grand","Motas BAGS no miradouro da Fóia"]].map(([i,a])=>`<img src="img/${i}.jpg" alt="${a}">`).join("");
+
+$("fq").innerHTML=[["Que experiência preciso de ter?","Os tours são em estrada, sem terra. As etapas têm em média cerca de 225 km por dia, com pausa a cada hora e meia. Precisa de estar à vontade em estradas de montanha com curvas."],["Posso levar pendura?","Sim. O pendura é uma opção do tour, com preço próprio."],["Não tenho mota. Posso alugar?","Sim. O aluguer de mota é um extra: diga-nos no pedido e indicamos os modelos disponíveis."],["Quantos quilómetros fazemos por dia?","Entre 130 e 300 km, conforme a etapa. Os km indicados são distâncias mínimas por estrada; o percurso real costuma ser um pouco maior."],["Quando recebo a rota para o GPS?","Depois da inscrição. O traçado completo só é entregue aos participantes."],["Onde começam os tours?","Os tours longos e o Alentejo & Vicentina saem de Lisboa, no Parque das Nações. O Douro & Gerês sai do Porto. A partida é às 8h00 de sábado."]]
+ .map(([q,a],i)=>`<details${i?"":" open"}><summary>${q}</summary><p>${a}</p></details>`).join("");
+
+$("tour").innerHTML=["Ainda não sei",...T.map(t=>t.n),"Tour por medida"].map(n=>`<option>${n}</option>`).join("");
+$("ftours").innerHTML=T.map(t=>`<a href="#t-${t.id}">${t.n}</a>`).join("");
+document.addEventListener("click",e=>{const a=e.target.closest("[data-t]");if(a)$("tour").value=a.dataset.t});
+$("f").addEventListener("submit",e=>{e.preventDefault();const o=$("ok");o.hidden=false;o.textContent="Esta é uma pré-visualização: o formulário ainda não envia. No site final, o pedido segue para bagsadventuretours@gmail.com.";});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
