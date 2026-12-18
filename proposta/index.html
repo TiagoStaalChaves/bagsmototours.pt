@@ -147,7 +147,12 @@ a{color:var(--gd)}
 .trips a small{font:400 13px Barlow;text-transform:none;letter-spacing:0;color:#aaa79e}
 @media(max-width:1000px){.yr{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:720px){.yr{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){.mo{padding:8px}.dg{font-size:11px;gap:1px}.mo h3{font-size:17px}.trips a{font-size:13px}}
+.trips .ct2{display:none}
+@media(max-width:640px){.lev{display:none!important}}
+@media(max-width:640px){.yr{grid-template-columns:minmax(0,1fr)}.mo.empty,.dg{display:none}.mo{padding:14px 16px}.mo h3{font-size:22px}
+.trips{gap:10px}.trips .tr{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#1f1e1c;border-radius:8px;padding:10px 12px;border-left:5px solid var(--c)}
+.trips .tr a{border:0;padding:0;font-size:18px}.trips .tr a small{display:block;font-size:14px}
+.trips .ct2{display:inline-block;flex:none;color:var(--gl);font:600 15px "Barlow Condensed";letter-spacing:.06em;text-transform:uppercase;text-decoration:none}}
 </style>
 <section class="sec cal" id="calendario"><div class="w">
   <h2>Calendário 2027</h2>
@@ -353,14 +358,14 @@ $("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(b)
 // Calendário anual
 const Y=2027,day=new Map();
 T.forEach(t=>t.s.forEach(([m,d])=>{const a=new Date(Y,m-1,d);const eve=new Date(Y,m-1,d-1);day.set(eve.toDateString(),{t,e:1});for(let k=0;k<t.d;k++){const x=new Date(Y,m-1,d+k);day.set(x.toDateString(),{t})}}));
-$("leg").innerHTML=T.map(t=>`<span><i style="background:${t.c}"></i>${t.n}</span>`).join("")+`<span><i class="eve"></i>Véspera: briefing e jantar</span>`;
+$("leg").innerHTML=T.map(t=>`<span><i style="background:${t.c}"></i>${t.n}</span>`).join("")+`<span class="lev"><i class="eve"></i>Véspera: briefing e jantar</span>`;
 const fmt=(m,d,n)=>{const a=new Date(Y,m-1,d),b=new Date(Y,m-1,d+n-1);return a.getMonth()===b.getMonth()?`${a.getDate()}–${b.getDate()}`:`${a.getDate()} ${MES[a.getMonth()].slice(0,3)} – ${b.getDate()} ${MES[b.getMonth()].slice(0,3)}`};
 $("yr").innerHTML=MES.map((nm,mi)=>{
  const first=new Date(Y,mi,1),off=(first.getDay()+6)%7,n=new Date(Y,mi+1,0).getDate();
  let cells="STQQSSD".split("").map(x=>`<b>${x}</b>`).join("")+"<span></span>".repeat(off);
  for(let d=1;d<=n;d++){const v=day.get(new Date(Y,mi,d).toDateString());cells+=v?(v.e?`<span class="e" style="--c:${v.t.c}" title="Véspera do ${v.t.n}">${d}</span>`:`<span class="t" style="background:${v.t.c}" title="${v.t.n}">${d}</span>`):`<span>${d}</span>`}
- const trips=T.flatMap(t=>t.s.filter(s=>s[0]===mi+1).map(s=>`<a href="#t-${t.id}" style="--c:${t.c}">${t.n} <small>${fmt(s[0],s[1],t.d)}</small></a>`)).join("");
- return `<div class="mo${mi===6||mi===7?" off":""}"><h3>${nm}</h3><div class="dg">${cells}</div>${trips?`<div class="trips">${trips}</div>`:""}</div>`}).join("");
+ const trips=T.flatMap(t=>t.s.filter(s=>s[0]===mi+1).map(s=>`<div class="tr" style="--c:${t.c}"><a href="#t-${t.id}" style="--c:${t.c}">${t.n} <small>${fmt(s[0],s[1],t.d)} · ${t.d} dias</small></a><a class="ct2" href="#contacto" data-t="${t.n}">Contactar →</a></div>`)).join("");
+ return `<div class="mo${mi===6||mi===7?" off":""}${trips?"":" empty"}"><h3>${nm}</h3><div class="dg">${cells}</div>${trips?`<div class="trips">${trips}</div>`:""}</div>`}).join("");
 
 $("steps").innerHTML=[["Escolhe o tour","Vê as datas de 2027 e os vídeos das estradas. Se tiveres dúvidas sobre o ritmo ou a mota, pergunta-nos."],["Reserva o lugar","Envia-nos o pedido. Mandamos o programa dia a dia, o preço e o que está incluído, e confirmamos o teu lugar."],["Aparece e conduz","Uns dias antes recebes a rota para o GPS. Na véspera juntamo-nos para o briefing e o jantar, e no dia seguinte saímos juntos."]]
  .map(([h,p])=>`<div class="st"><h3>${h}</h3><p>${p}</p></div>`).join("");
