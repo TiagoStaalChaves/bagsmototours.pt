@@ -26,3 +26,11 @@ Domínio principal: bagsadventuretours.com (bagsmototours.pt e bagsadventuretour
 
 ## Contactos
 - Email bagsadventuretours@gmail.com · WhatsApp +351 936 746 564 · YouTube @BAGS-333.
+
+## Trabalho de rotas (próxima sessão)
+- Objetivo: rever com o Tiago os trajetos e locais de cada tour, adaptar às rotas já feitas e refazer o Grand Tour em 15 dias (com km).
+- Itinerários atuais dia a dia: `rotas/itinerarios.md` (o Grand Tour ainda está na versão de 12 dias).
+- GPX no iCloud do Tiago, pasta `BAGS_MOTOS/Portugal TOURS` (a pasta antes chamava-se MOTOS): BAGS_Grand_Tour_12dias.gpx, BAGS_Portugal_Essencial_9dias.gpx, BAGS_Douro_Geres_6dias.gpx, BAGS_Alentejo_Vicentina_6dias.gpx, BAGS_Andaluzia_Desertos_7dias.gpx, Portugal_Essential_B_Porto.gpx, Rota_Portugal_compilacao.kml; calendário em "calendario eventos 2027.png"; custos em BAGS_Calculadora_Tours.xlsx e BAGS_Custos_Proveitos_Tours_2027.xlsx. Rotas de passeios feitos (Andaluzia, N2, Picos, Rota Norte, Marrocos…) em `BAGS_MOTOS/Passeios`.
+- Os GPX e ficheiros de rota NÃO vão para este repositório (é público).
+- Regras das rotas: até ~300 km por dia (média ~225); estradas panorâmicas e nacionais (N2, N222, serras); sem off-road; pausas regulares ao ritmo do grupo (café conhecido, bomba ou miradouro); evitar repetir estradas em dias seguidos; dias de descanso só onde há o que ver; sempre Sintra, Tomar, Piódão, Torre (chegar ao fim do dia à pousada), Douro pela N222 com quinta, Porto (dormida em Gaia junto ao rio). Km são mínimos por estrada; o real costuma ser 10–25 % maior. Afinar no MyRoute.
+- Na conversa do projeto BAGS no claude.ai há mais contexto: documentos Site_BAGS_Tours_estado.md, Rotas_Portugal_Tour_estado_atual.md, rotas_dados.json e rotas_geometria.json, e o mapa "Rotas Portugal Tour" (artefacto).
